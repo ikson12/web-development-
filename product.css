@@ -1,0 +1,39 @@
+body{
+font-family: Arial;
+background-color:#f2f2f2;
+text-align:center;
+}
+
+.container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width: 100px;
+margin:15px;
+padding:10px;
+border-radius:8px;
+box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+height:100px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+}
+
+button{
+background:#007bff;
+color:white;
+border:none;
+padding:8px;
+border-radius:5px;
+cursor:pointer;
+}
